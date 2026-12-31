@@ -1,5 +1,7 @@
 # Initial-Condition Response Theory
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25849212.svg)](https://doi.org/10.5281/zenodo.25849212)
+
 Reproducibility materials accompanying the research manuscript:
 
 **Initial-Condition Response Theory for Separable Scalar Differential Equations: Transit-Time Inversion, Non-Identifiability, Stability, and Applications**
@@ -55,13 +57,15 @@ The separate bucket/tank-draining experiment associated with the research progra
 
 ## Citation
 
-If you use or adapt these materials, please cite the associated manuscript:
+If you use or adapt this software release, please cite the archived version:
 
-> Hussaini, Y. H. (2026). *Initial-Condition Response Theory for Separable Scalar Differential Equations: Transit-Time Inversion, Non-Identifiability, Stability, and Applications*. Independent research manuscript.
+> Hussaini, Y. H. (2026). *Initial-Condition Response Theory: Reproducibility Materials* (v1.0.0). Zenodo. https://doi.org/10.5281/zenodo.25849212
 
-**Code repository:** https://github.com/hyleresco/initial-condition-response-theory
+The DOI identifies this archived v1.0.0 release. For the latest development version, use the GitHub repository:
 
-A versioned archival DOI will be added here after the repository is archived with Zenodo. Until then, cite the GitHub repository URL above.
+https://github.com/hyleresco/initial-condition-response-theory
+
+The associated research manuscript is a separate scholarly work and should be cited separately when discussing the theory.
 
 ## License
 
