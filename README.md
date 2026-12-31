@@ -1,45 +1,68 @@
-# Initial-Condition Response: Reproducibility Files
+# Initial-Condition Response Theory
 
-Companion materials for the manuscript:
+Reproducibility materials accompanying the research manuscript:
 
-**Initial-Condition Response for Separable Scalar Differential Equations:
-Transit-Time Inversion, Identifiability, and Stability**
+**Initial-Condition Response Theory for Separable Scalar Differential Equations: Transit-Time Inversion, Non-Identifiability, Stability, and Applications**
 
-## Contents
+**Author:** Yusuf Hussaini Hussaini  
+**Research status:** Independent research  
+**Manuscript date:** 30 December 2026
 
-- `reproduce.py` — regenerates the synthetic numerical examples and reports the RMSE values and comparison tables.
-- `figures/` — figures used in the manuscript.
+## Overview
+
+This repository contains Python code and figures for reproducing the manuscript's synthetic numerical examples on inverse reconstruction from transit-time data. The examples cover autonomous and nonautonomous separable scalar differential equations, together with a quadratic-drag application.
+
+## Repository contents
+
+- `reproduce.py` — regenerates the numerical examples and reports reconstruction errors and comparison tables.
+- `figures/` — figures accompanying the numerical examples.
+- `requirements.txt` — Python package requirements.
+- `LICENSE` — MIT License.
 
 ## Requirements
 
 Python 3 with NumPy, SciPy, and Matplotlib.
 
-Install dependencies with:
+Install the dependencies:
 
 ```bash
-python -m pip install numpy scipy matplotlib
+python -m pip install -r requirements.txt
 ```
 
-## Reproduce
+## Reproduce the results
 
-Run:
+From the repository root, run:
 
 ```bash
 python reproduce.py
 ```
 
-The reference run reports RMSE values of approximately:
+The reference run reports approximate root-mean-square errors (RMSE):
 
-- Autonomous reconstruction: `0.199`
-- Nonautonomous reconstruction: `0.350`
-- Quadratic-drag reconstruction: `0.141`
+| Numerical example | RMSE |
+|---|---:|
+| Autonomous reconstruction | 0.199 |
+| Nonautonomous reconstruction | 0.350 |
+| Quadratic-drag reconstruction | 0.141 |
 
 The script also prints the method-comparison and sensitivity tables. Small numerical differences may occur across software versions.
 
-## Scope
+## Scope and limitations
 
-All data are synthetic. The script does not reproduce or claim experimental validation. The bucket/tank experiment discussed in the manuscript is intended to test only the autonomous transit-time inversion.
+All datasets used by the script are synthetic. These computations demonstrate the numerical examples and are not experimental validation.
+
+The separate bucket/tank-draining experiment associated with the research programme is intended to test only the autonomous transit-time inversion. It is not represented as validation of the nonautonomous theory or of the full theoretical framework.
 
 ## Citation
 
-Please cite the associated manuscript when reusing these materials. Add the final repository DOI or URL to the manuscript's Data and Code Availability section after this repository has been published.
+If you use or adapt these materials, please cite the associated manuscript:
+
+> Hussaini, Y. H. (2026). *Initial-Condition Response Theory for Separable Scalar Differential Equations: Transit-Time Inversion, Non-Identifiability, Stability, and Applications*. Independent research manuscript.
+
+**Code repository:** https://github.com/hyleresco/initial-condition-response-theory
+
+A versioned archival DOI will be added here after the repository is archived with Zenodo. Until then, cite the GitHub repository URL above.
+
+## License
+
+The code and accompanying materials in this repository are distributed under the MIT License. See [LICENSE](LICENSE).
