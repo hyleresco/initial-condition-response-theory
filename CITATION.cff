@@ -1,5 +1,5 @@
 cff-version: 1.2.0
-message: "If you use these research software materials, please cite them as follows."
+message: "If you use these research software materials, please cite the archived release."
 title: "Initial-Condition Response Theory: Reproducibility Materials"
 authors:
   - family-names: Hussaini
@@ -8,6 +8,9 @@ version: 1.0.0
 date-released: 2026-12-31
 type: software
 repository-code: "https://github.com/hyleresco/initial-condition-response-theory"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.25849212"
 license: MIT
 abstract: >-
   Python code and figures for reproducing synthetic numerical examples
