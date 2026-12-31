@@ -41,6 +41,17 @@ xs, dx = spline_derivative(m1, xA_obs, sig2)
 g2_hat = -1.0 / ((1 + xs**2) * dx)
 rmse_non = rmse(g2_hat, g1)
 
+# Boundary-margin sensitivity for Example 2 (same fit, different evaluation window)
+margins = [3, 5, 8, 10, 12, 15, 20]
+margin_rmse = [
+    float(np.sqrt(np.mean((g2_hat[k:-k] - g1[k:-k]) ** 2)))
+    for k in margins
+]
+xA_prime = -1.0 / ((1 + xA**2) * (1 + m1**2))
+H_prime = -1.0 / (1 + m1**2)  # H(m) = G(x_A(m))
+c0_xA = float(np.min(np.abs(xA_prime)))
+c0_H = float(np.min(np.abs(H_prime)))
+
 # Example 3: quadratic drag
 g0, c = 9.81, 0.5
 a = np.sqrt(g0 / c)
@@ -160,3 +171,8 @@ for row in rows:
 print("kappa, autonomous RMSE, nonautonomous RMSE")
 for row in sens:
     print(f"{row[0]:<6} {row[1]:.3f} {row[2]:.3f}")
+print("margin, nonautonomous RMSE")
+for k, value in zip(margins, margin_rmse):
+    print(f"{k:<6} {value:.3f}")
+print(f"min |x_A'| on grid {c0_xA:.6f}")
+print(f"min |H'| on grid {c0_H:.6f}")
